@@ -1,0 +1,12 @@
+{
+  "receipt": {
+    "sha256": "494dd66069c3511f79b20f75dfa02420600a8a70f6709b4332c2b119de2932b5",
+    "file_name": "AnimatedSticker.tgs",
+    "verdict": "UNVERIFIED",
+    "source": "none",
+    "summary": "Not found in local database or MalwareBazaar. VirusTotal check not available yet.",
+    "timestamp": "2026-12-21T17:06:58Z"
+  },
+  "signature": "1YoEM5ua2bsENE1oIkZVutYOYZoNLSbaMFg4CT5OxFX0FMMZHsE/fm7GSjxnVVLA5eC8BKQ4ZRzT+sJajiL/Cw==",
+  "algorithm": "Ed25519"
+}

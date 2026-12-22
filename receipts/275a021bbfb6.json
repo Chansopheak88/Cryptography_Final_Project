@@ -1,0 +1,12 @@
+{
+  "receipt": {
+    "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+    "file_name": "eicar.com",
+    "verdict": "KNOWN_MALICIOUS",
+    "source": "local_db",
+    "summary": "EICAR standard antivirus test file (harmless, used for demos) (cached, originally from eicar_test)",
+    "timestamp": "2026-12-21T17:08:44Z"
+  },
+  "signature": "a3gUZqJDWsOgjRHk9iACh61eITtc9vripVbrSqSlP0TQ6w3Vb7lLj0CGmHbayt12W7JWcGYlFB9V9Q7LMGOrAg==",
+  "algorithm": "Ed25519"
+}
